@@ -1,0 +1,11 @@
+
+CREATE DATABASE IF NOT EXISTS `gallery` CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE `gallery`;
+
+CREATE TABLE IF NOT EXISTS `photos` (
+  `id` INT AUTO_INCREMENT PRIMARY KEY,
+  `title` VARCHAR(100) NOT NULL,
+  `description` TEXT,
+  `filename` VARCHAR(255) NOT NULL,
+  `uploaded_on` DATETIME DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
